@@ -1,0 +1,6 @@
+360px  anchors DIFF approach: 1580 vs 220; journey-evento: -1977 vs 220; read-more: 211 vs 220 | progress same (top=0 enter=0.0000 mid=0.3535 late=0.8928 end=1.0000) | toggles same | height 20511 vs 20872 | overflow 0/0
+390px  anchors DIFF more-faq: 135 vs 220; contact: 119 vs 220 | progress same (top=0 enter=0.0000 mid=0.3370 late=0.8975 end=1.0000) | toggles same | height 19606 vs 20280 | overflow 0/0
+768px  anchors DIFF built: 522 vs 244; at-a-glance: -12 vs 244; more-faq: 5690 vs 244; read-more: 46 vs 244; contact: 579 vs 244 | progress same (top=0 enter=0.0000 mid=0.4066 late=0.9525 end=1.0000) | toggles same | height 16744 vs 17897 | overflow 0/0
+1024px  anchors DIFF journey-evento: -1071 vs 244; at-a-glance: 178 vs 244; more-faq: 194 vs 244; read-more: 199 vs 244; contact: 184 vs 244 | progress same (top=0 enter=0.0000 mid=0.4474 late=0.9456 end=1.0000) | toggles same | height 15008 vs 15966 | overflow 0/0
+1440px  anchors DIFF journey-evento: -969 vs 244; read-more: 202 vs 244; contact: -60 vs 244 | progress same (top=0 enter=0.0000 mid=0.4730 late=0.9607 end=1.0000) | toggles same | height 14057 vs 15016 | overflow 0/0
+5 width(s) with differences

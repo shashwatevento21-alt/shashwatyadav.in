@@ -1,0 +1,372 @@
+{
+ "live-360": {
+  "anchors": {
+   "who": 220,
+   "approach": 1580,
+   "glance": 220,
+   "industries": 220,
+   "results": 220,
+   "campaigns": 220,
+   "journey": 220,
+   "journey-evento": -1977,
+   "evento": 220,
+   "services": 220,
+   "clients": 220,
+   "skills": 220,
+   "process": 220,
+   "certifications": 220,
+   "built": 220,
+   "faq": 220,
+   "at-a-glance": 220,
+   "more-faq": 216,
+   "read-more": 211,
+   "contact": 220
+  },
+  "progress": {
+   "top": "0.0000",
+   "enter": "0.0000",
+   "mid": "0.3535",
+   "late": "0.8928",
+   "end": "1.0000"
+  },
+  "toggles": {
+   "chapter": "false>true",
+   "faq": "false>true"
+  },
+  "height": 20511,
+  "overflow": 0
+ },
+ "live-390": {
+  "anchors": {
+   "who": 220,
+   "approach": 220,
+   "glance": 220,
+   "industries": 220,
+   "results": 220,
+   "campaigns": 220,
+   "journey": 220,
+   "journey-evento": 220,
+   "evento": 220,
+   "services": 220,
+   "clients": 220,
+   "skills": 220,
+   "process": 220,
+   "certifications": 220,
+   "built": 220,
+   "faq": 220,
+   "at-a-glance": 220,
+   "more-faq": 135,
+   "read-more": 220,
+   "contact": 119
+  },
+  "progress": {
+   "top": "0.0000",
+   "enter": "0.0000",
+   "mid": "0.3370",
+   "late": "0.8975",
+   "end": "1.0000"
+  },
+  "toggles": {
+   "chapter": "false>true",
+   "faq": "false>true"
+  },
+  "height": 19606,
+  "overflow": 0
+ },
+ "live-768": {
+  "anchors": {
+   "who": 244,
+   "approach": 244,
+   "glance": 244,
+   "industries": 244,
+   "results": 244,
+   "campaigns": 244,
+   "journey": 244,
+   "journey-evento": 244,
+   "evento": 244,
+   "services": 244,
+   "clients": 244,
+   "skills": 244,
+   "process": 244,
+   "certifications": 244,
+   "built": 522,
+   "faq": 244,
+   "at-a-glance": -12,
+   "more-faq": 5690,
+   "read-more": 46,
+   "contact": 579
+  },
+  "progress": {
+   "top": "0.0000",
+   "enter": "0.0000",
+   "mid": "0.4066",
+   "late": "0.9525",
+   "end": "1.0000"
+  },
+  "toggles": {
+   "chapter": "false>true",
+   "faq": "false>true"
+  },
+  "height": 16744,
+  "overflow": 0
+ },
+ "live-1024": {
+  "anchors": {
+   "who": 244,
+   "approach": 244,
+   "glance": 244,
+   "industries": 244,
+   "results": 244,
+   "campaigns": 244,
+   "journey": 244,
+   "journey-evento": -1071,
+   "evento": 244,
+   "services": 244,
+   "clients": 244,
+   "skills": 244,
+   "process": 244,
+   "certifications": 244,
+   "built": 244,
+   "faq": 244,
+   "at-a-glance": 178,
+   "more-faq": 194,
+   "read-more": 199,
+   "contact": 184
+  },
+  "progress": {
+   "top": "0.0000",
+   "enter": "0.0000",
+   "mid": "0.4474",
+   "late": "0.9456",
+   "end": "1.0000"
+  },
+  "toggles": {
+   "chapter": "false>true",
+   "faq": "false>true"
+  },
+  "height": 15008,
+  "overflow": 0
+ },
+ "live-1440": {
+  "anchors": {
+   "who": 244,
+   "approach": 244,
+   "glance": 244,
+   "industries": 244,
+   "results": 244,
+   "campaigns": 244,
+   "journey": 244,
+   "journey-evento": -969,
+   "evento": 244,
+   "services": 244,
+   "clients": 244,
+   "skills": 244,
+   "process": 244,
+   "certifications": 244,
+   "built": 244,
+   "faq": 244,
+   "at-a-glance": 244,
+   "more-faq": 244,
+   "read-more": 202,
+   "contact": -60
+  },
+  "progress": {
+   "top": "0.0000",
+   "enter": "0.0000",
+   "mid": "0.4730",
+   "late": "0.9607",
+   "end": "1.0000"
+  },
+  "toggles": {
+   "chapter": "false>true",
+   "faq": "false>true"
+  },
+  "height": 14057,
+  "overflow": 0
+ },
+ "local-360": {
+  "anchors": {
+   "who": 220,
+   "approach": 220,
+   "glance": 220,
+   "industries": 220,
+   "results": 220,
+   "campaigns": 220,
+   "journey": 220,
+   "journey-evento": 220,
+   "evento": 220,
+   "services": 220,
+   "clients": 220,
+   "skills": 220,
+   "process": 220,
+   "certifications": 220,
+   "built": 220,
+   "faq": 220,
+   "at-a-glance": 220,
+   "more-faq": 220,
+   "read-more": 220,
+   "contact": 220
+  },
+  "progress": {
+   "top": "0",
+   "enter": "0.0000",
+   "mid": "0.3535",
+   "late": "0.8928",
+   "end": "1.0000"
+  },
+  "toggles": {
+   "chapter": "false>true",
+   "faq": "false>true"
+  },
+  "height": 20872,
+  "overflow": 0
+ },
+ "local-390": {
+  "anchors": {
+   "who": 220,
+   "approach": 220,
+   "glance": 220,
+   "industries": 220,
+   "results": 220,
+   "campaigns": 220,
+   "journey": 220,
+   "journey-evento": 220,
+   "evento": 220,
+   "services": 220,
+   "clients": 220,
+   "skills": 220,
+   "process": 220,
+   "certifications": 220,
+   "built": 220,
+   "faq": 220,
+   "at-a-glance": 220,
+   "more-faq": 220,
+   "read-more": 220,
+   "contact": 220
+  },
+  "progress": {
+   "top": "0",
+   "enter": "0.0000",
+   "mid": "0.3370",
+   "late": "0.8975",
+   "end": "1.0000"
+  },
+  "toggles": {
+   "chapter": "false>true",
+   "faq": "false>true"
+  },
+  "height": 20280,
+  "overflow": 0
+ },
+ "local-768": {
+  "anchors": {
+   "who": 244,
+   "approach": 244,
+   "glance": 244,
+   "industries": 244,
+   "results": 244,
+   "campaigns": 244,
+   "journey": 244,
+   "journey-evento": 244,
+   "evento": 244,
+   "services": 244,
+   "clients": 244,
+   "skills": 244,
+   "process": 244,
+   "certifications": 244,
+   "built": 244,
+   "faq": 244,
+   "at-a-glance": 244,
+   "more-faq": 244,
+   "read-more": 244,
+   "contact": 244
+  },
+  "progress": {
+   "top": "0",
+   "enter": "0.0000",
+   "mid": "0.4066",
+   "late": "0.9525",
+   "end": "1.0000"
+  },
+  "toggles": {
+   "chapter": "false>true",
+   "faq": "false>true"
+  },
+  "height": 17897,
+  "overflow": 0
+ },
+ "local-1024": {
+  "anchors": {
+   "who": 244,
+   "approach": 244,
+   "glance": 244,
+   "industries": 244,
+   "results": 244,
+   "campaigns": 244,
+   "journey": 244,
+   "journey-evento": 244,
+   "evento": 244,
+   "services": 244,
+   "clients": 244,
+   "skills": 244,
+   "process": 244,
+   "certifications": 244,
+   "built": 244,
+   "faq": 244,
+   "at-a-glance": 244,
+   "more-faq": 244,
+   "read-more": 244,
+   "contact": 244
+  },
+  "progress": {
+   "top": "0",
+   "enter": "0.0000",
+   "mid": "0.4474",
+   "late": "0.9456",
+   "end": "1.0000"
+  },
+  "toggles": {
+   "chapter": "false>true",
+   "faq": "false>true"
+  },
+  "height": 15966,
+  "overflow": 0
+ },
+ "local-1440": {
+  "anchors": {
+   "who": 244,
+   "approach": 244,
+   "glance": 244,
+   "industries": 244,
+   "results": 244,
+   "campaigns": 244,
+   "journey": 244,
+   "journey-evento": 244,
+   "evento": 244,
+   "services": 244,
+   "clients": 244,
+   "skills": 244,
+   "process": 244,
+   "certifications": 244,
+   "built": 244,
+   "faq": 244,
+   "at-a-glance": 244,
+   "more-faq": 244,
+   "read-more": 244,
+   "contact": 244
+  },
+  "progress": {
+   "top": "0",
+   "enter": "0.0000",
+   "mid": "0.4730",
+   "late": "0.9607",
+   "end": "1.0000"
+  },
+  "toggles": {
+   "chapter": "false>true",
+   "faq": "false>true"
+  },
+  "height": 15016,
+  "overflow": 0
+ }
+}

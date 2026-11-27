@@ -339,3 +339,49 @@ a.abt-hl:focus-visible { outline: 3px solid var(--a-primary, var(--ss-blue)); ou
   .abt-minibar { top: var(--header-h); }
 }
 .abt-name > span { margin-right: 0; }
+
+/* Page speed: sections far below the screen are not laid out or painted until they get close (content-visibility). The placeholder heights are the measured
+   content heights at each width, so the page does not jump; the browser remembers the real height after the first render (auto).
+   Not used while jumping to an in-page link (class abt-no-cv, set by the small script in the head): then every section is laid out, so the jump lands exactly. */
+html:not(.abt-no-cv) #industries,
+html:not(.abt-no-cv) #results,
+html:not(.abt-no-cv) #campaigns,
+html:not(.abt-no-cv) #journey,
+html:not(.abt-no-cv) #evento,
+html:not(.abt-no-cv) #services,
+html:not(.abt-no-cv) #clients,
+html:not(.abt-no-cv) #skills,
+html:not(.abt-no-cv) #process,
+html:not(.abt-no-cv) #certifications,
+html:not(.abt-no-cv) #built,
+html:not(.abt-no-cv) #faq,
+html:not(.abt-no-cv) #at-a-glance,
+html:not(.abt-no-cv) #more-faq,
+html:not(.abt-no-cv) #read-more { content-visibility: auto; contain-intrinsic-size: auto var(--ph); }
+#industries { --ph: 631px; }
+#results { --ph: 1441px; }
+#campaigns { --ph: 422px; }
+#journey { --ph: 3320px; }
+#evento { --ph: 282px; }
+#services { --ph: 341px; }
+#clients { --ph: 309px; }
+#skills { --ph: 931px; }
+#process { --ph: 600px; }
+#certifications { --ph: 1109px; }
+#built { --ph: 452px; }
+#faq { --ph: 1297px; }
+#at-a-glance { --ph: 774px; }
+#more-faq { --ph: 314px; }
+#read-more { --ph: 284px; }
+@media (max-width: 374px) {
+  #industries { --ph: 710px; } #results { --ph: 1484px; } #campaigns { --ph: 422px; } #journey { --ph: 3564px; } #evento { --ph: 312px; } #services { --ph: 368px; } #clients { --ph: 309px; } #skills { --ph: 931px; } #process { --ph: 621px; } #certifications { --ph: 1152px; } #built { --ph: 476px; } #faq { --ph: 1331px; } #at-a-glance { --ph: 927px; } #more-faq { --ph: 336px; } #read-more { --ph: 332px; }
+}
+@media (min-width: 600px) {
+  #industries { --ph: 438px; } #results { --ph: 899px; } #campaigns { --ph: 300px; } #journey { --ph: 2348px; } #evento { --ph: 262px; } #services { --ph: 294px; } #clients { --ph: 262px; } #skills { --ph: 528px; } #process { --ph: 332px; } #certifications { --ph: 751px; } #built { --ph: 319px; } #faq { --ph: 1082px; } #at-a-glance { --ph: 526px; } #more-faq { --ph: 299px; } #read-more { --ph: 247px; }
+}
+@media (min-width: 1024px) {
+  #industries { --ph: 414px; } #results { --ph: 787px; } #campaigns { --ph: 246px; } #journey { --ph: 2527px; } #evento { --ph: 235px; } #services { --ph: 219px; } #clients { --ph: 187px; } #skills { --ph: 429px; } #process { --ph: 257px; } #certifications { --ph: 636px; } #built { --ph: 222px; } #faq { --ph: 1082px; } #at-a-glance { --ph: 456px; } #more-faq { --ph: 250px; } #read-more { --ph: 174px; }
+}
+@media (min-width: 1280px) {
+  #industries { --ph: 387px; } #results { --ph: 686px; } #campaigns { --ph: 246px; } #journey { --ph: 2301px; } #evento { --ph: 187px; } #services { --ph: 219px; } #clients { --ph: 187px; } #skills { --ph: 429px; } #process { --ph: 215px; } #certifications { --ph: 636px; } #built { --ph: 222px; } #faq { --ph: 1082px; } #at-a-glance { --ph: 440px; } #more-faq { --ph: 250px; } #read-more { --ph: 174px; }
+}
