@@ -14,6 +14,9 @@ const before = JSON.parse(fs.readFileSync(beforeFile, 'utf8'));
 const optional = (f) => { try { return JSON.parse(fs.readFileSync(path.join(root, f), 'utf8')); } catch { return null; } };
 const SEO_OVERRIDES = optional('seo-overrides.json') || {};
 const EXPERIENCE = optional('experience-text.json');
+const ABOUT_EDITS = optional('about-edits.json');
+let ABOUT_NEW = null; try { ABOUT_NEW = fs.readFileSync(path.join(root, 'about-new-sections.html'), 'utf8'); } catch { /* none */ }
+let newSectionsMissing = '';
 
 const ALLOWED_TEXT = ['Skip to content', 'All courses', 'Courses and upcoming live classes', '3-hour live deep dives', 'Search and Demand Gen lead campaigns', 'Lead and engagement campaigns', 'Prompting, building and automation'];
 const ALLOWED_LINKS = new Set(['#main|Skip to content', '/courses/|All coursesCourses and upcoming live classes', '/courses/master-classes/|Master Classes3-hour live deep dives', '/courses/google-ads/|Google AdsSearch and Demand Gen lead campaigns', '/courses/meta-ads/|Meta AdsLead and engagement campaigns', '/courses/claude-mastery/|Claude and Claude CodePrompting, building and automation']);
@@ -39,17 +42,48 @@ function normalise(side, isBefore) {
     if (isBefore) {
       // the approved SEO title/description changes (redesign/seo-overrides.json) are expected in the "after" side
       const ov = SEO_OVERRIDES[pagePath];
+      const oldTitle = e.head.title;
       if (ov && ov.title) e.head.title = ov.title;
       if (ov && ov.description) for (const m of e.head.meta) if (m.name === 'description') m.content = ov.description;
+      // the hidden "source page" form field carries the page title (set by the page script), so it follows the approved title
+      if (ov && ov.title) for (const f of e.forms) for (const fld of f.fields) if (fld.id === 'form-source-page' && fld.value) fld.value = fld.value.replace(oldTitle, ov.title);
+      if (ov && ov.title) for (const m of e.head.meta) if (m.property === 'og:title' || m.name === 'twitter:title') m.content = ov.title;
+      if (ov && ov.description) for (const m of e.head.meta) if (m.property === 'og:description' || m.name === 'twitter:description') m.content = ov.description;
       // the approved experience wording (redesign/experience-text.json), when present, replaces the old figure in the baseline text
       if (EXPERIENCE && EXPERIENCE[pagePath]) for (const [from, to] of EXPERIENCE[pagePath]) e.text.content = e.text.content.split(from).join(to);
+      // the approved word-level edits to the About page (redesign/about-edits.json)
+      if (pagePath === '/about' && ABOUT_EDITS) {
+        for (const [from, to] of ABOUT_EDITS['/about'] || []) {
+          const f = from.replace(/^>|<$/g, ''), t = to.replace(/^>|<$/g, '');
+          if (/href=/.test(f)) { for (const l of e.links) if (l.href === '/portfolio' && l.text === 'Read the full case studies') l.href = '/portfolio/'; continue; }
+          e.text.content = e.text.content.split(f).join(t);
+          for (const h of e.headings) h.text = h.text.split(f).join(t);
+        }
+      }
       if (e.text.content.endsWith(' ' + MENU_TEXT)) e.text.content = e.text.content.slice(0, -(MENU_TEXT.length + 1));
       // the five old dropdown links (they were appended to the end of <body>, so they sit in the baseline's content region)
       e.links = e.links.filter((l) => !(l.region === 'content' && l.href.startsWith('/courses/') && ALLOWED_LINKS.has(l.href + '|' + l.text) && l.text.length > 14));
+    } else if (pagePath === '/about' && ABOUT_NEW) {
+      // the approved NEW sections (redesign/about-new-sections.html) are taken out of the "after" side; everything else must match the baseline exactly
+      const plainText = ABOUT_NEW.replace(/<svg[\s\S]*?<\/svg>/g, ' ').replace(/<!--[\s\S]*?-->/g, ' ').replace(/<\/?(a|strong|span|b|em)(\s[^>]*)?>/g, ' ').replace(/<[^>]+>/g, ' ').replace(/&ndash;/g, '–').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
+      const at = e.text.content.indexOf(plainText);
+      if (at < 0) newSectionsMissing = 'the new About sections were not found in the page text';
+      else e.text.content = (e.text.content.slice(0, at).trimEnd() + ' ' + e.text.content.slice(at + plainText.length).trimStart()).trim();
+      for (const m of ABOUT_NEW.matchAll(/<(h[1-6])[^>]*>([\s\S]*?)<\/\1>/g)) {
+        const level = +m[1][1], txt = m[2].replace(/<svg[\s\S]*?<\/svg>/g, '').replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
+        const i = e.headings.findIndex((h) => h.region === 'content' && h.level === level && h.text === txt);
+        if (i >= 0) e.headings.splice(i, 1); else newSectionsMissing = 'heading not found: ' + txt;
+      }
+      for (const m of ABOUT_NEW.matchAll(/<a\b([^>]*)>([\s\S]*?)<\/a>/g)) {
+        const href = (m[1].match(/href="([^"]*)"/) || [])[1], txt = m[2].replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+        const i = e.links.findIndex((l) => l.region === 'content' && l.href === href && l.text === txt);
+        if (i >= 0) e.links.splice(i, 1); else newSectionsMissing = 'link not found: ' + href + ' ' + txt;
+      }
     }
   }
 }
 normalise(after, false); normalise(before, true);
+if (newSectionsMissing) { console.log('ABOUT NEW SECTIONS: ' + newSectionsMissing); }
 const report = {}; let total = 0;
 for (const [p, a] of Object.entries(after.pages)) {
   const b = before.pages[p];
