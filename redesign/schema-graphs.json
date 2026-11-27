@@ -148,10 +148,17 @@
      "https://www.linkedin.com/in/shashwat-yadav-9258bb131",
      "https://www.instagram.com/shashwat.ai.seo"
     ],
-    "alumniOf": {
-     "@type": "EducationalOrganization",
-     "name": "Shankar Charya Technical Campus"
-    },
+    "alumniOf": [
+     {
+      "@type": "EducationalOrganization",
+      "name": "Shankar Charya Technical Campus"
+     },
+     {
+      "@type": "EducationalOrganization",
+      "name": "Digital Scholar",
+      "url": "https://www.digitalscholar.in/"
+     }
+    ],
     "hasOccupation": {
      "@type": "Occupation",
      "name": "Performance Marketer and SEO Specialist",
@@ -179,7 +186,85 @@
      "Elementor",
      "Claude Code",
      "n8n",
-     "AI agents"
+     "AI agents",
+     "SEO",
+     "Generative Engine Optimisation",
+     "AI automation"
+    ],
+    "alternateName": [
+     "Shashwat"
+    ],
+    "hasCredential": [
+     {
+      "@type": "EducationalOccupationalCredential",
+      "name": "Digital Marketing Program (First Class with Distinction)",
+      "credentialCategory": "certificate",
+      "recognizedBy": {
+       "@type": "Organization",
+       "name": "Digital Scholar",
+       "url": "https://www.digitalscholar.in/"
+      }
+     },
+     {
+      "@type": "EducationalOccupationalCredential",
+      "name": "Google Ads Performance Specialist",
+      "credentialCategory": "certificate",
+      "recognizedBy": {
+       "@type": "Organization",
+       "name": "Digital Scholar",
+       "url": "https://www.digitalscholar.in/"
+      }
+     },
+     {
+      "@type": "EducationalOccupationalCredential",
+      "name": "Meta Ads Performance Specialist",
+      "credentialCategory": "certificate",
+      "recognizedBy": {
+       "@type": "Organization",
+       "name": "Digital Scholar",
+       "url": "https://www.digitalscholar.in/"
+      }
+     },
+     {
+      "@type": "EducationalOccupationalCredential",
+      "name": "Social Media Content Expert",
+      "credentialCategory": "certificate",
+      "recognizedBy": {
+       "@type": "Organization",
+       "name": "Digital Scholar",
+       "url": "https://www.digitalscholar.in/"
+      }
+     },
+     {
+      "@type": "EducationalOccupationalCredential",
+      "name": "AI Creative Production Expert",
+      "credentialCategory": "certificate",
+      "recognizedBy": {
+       "@type": "Organization",
+       "name": "Digital Scholar",
+       "url": "https://www.digitalscholar.in/"
+      }
+     },
+     {
+      "@type": "EducationalOccupationalCredential",
+      "name": "AI Agent Specialist",
+      "credentialCategory": "certificate",
+      "recognizedBy": {
+       "@type": "Organization",
+       "name": "Digital Scholar",
+       "url": "https://www.digitalscholar.in/"
+      }
+     },
+     {
+      "@type": "EducationalOccupationalCredential",
+      "name": "AI Search and LLM Optimisation Expert",
+      "credentialCategory": "certificate",
+      "recognizedBy": {
+       "@type": "Organization",
+       "name": "Digital Scholar",
+       "url": "https://www.digitalscholar.in/"
+      }
+     }
     ]
    },
    {
@@ -212,13 +297,13 @@
    },
    {
     "@type": [
-     "WebPage",
+     "ProfilePage",
      "AboutPage"
     ],
     "@id": "https://shashwatyadav.com/about#webpage",
     "url": "https://shashwatyadav.com/about",
-    "name": "Shashwat Yadav: Complete Biography, Experience & Skills",
-    "description": "Shashwat Yadav is a performance marketer and SEO specialist in Raipur. Read his biography, experience and skills, then contact him on WhatsApp or by form.",
+    "name": "Shashwat Yadav Biography: Proven SEO & Performance Expert",
+    "description": "Shashwat Yadav is a Raipur-based performance marketer and SEO and GEO expert. Explore Shashwat's journey, skills and certifications, then get in touch today.",
     "isPartOf": {
      "@id": "https://shashwatyadav.com/#website"
     },
@@ -278,7 +363,7 @@
       "name": "Does Shashwat Yadav teach?",
       "acceptedAnswer": {
        "@type": "Answer",
-       "text": "Yes. He teaches through The Digital School in Raipur and runs live classes."
+       "text": "Yes. Shashwat teaches through The Digital School in Raipur and runs live classes."
       }
      },
      {
@@ -318,7 +403,7 @@
       "name": "What is GEO, and does Shashwat Yadav offer it?",
       "acceptedAnswer": {
        "@type": "Answer",
-       "text": "GEO is optimising content so AI tools such as ChatGPT and Gemini surface and cite a business. Yes, it is part of his SEO work."
+       "text": "GEO is optimising content so AI tools such as ChatGPT and Gemini surface and cite a business. Yes, GEO is part of Shashwat’s SEO work."
       }
      },
      {
@@ -334,7 +419,7 @@
       "name": "Does Shashwat Yadav use AI in his work?",
       "acceptedAnswer": {
        "@type": "Answer",
-       "text": "Yes. He uses Claude Code for development, n8n and AI agents for automation, and AI creative tools for ads and video."
+       "text": "Yes. Shashwat uses Claude Code for development, n8n and AI agents for automation, and AI creative tools for ads and video."
       }
      },
      {
@@ -367,6 +452,30 @@
       "acceptedAnswer": {
        "@type": "Answer",
        "text": "Websites, landing pages, workflow automations and tools using Claude Code and n8n, including the Insinfluencer website and creator platform, built from scratch."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Is shashwatyadav.in the same as shashwatyadav.com?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Yes. shashwatyadav.in redirects to shashwatyadav.com, which is Shashwat’s website."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Where can I see Shashwat’s certifications?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Every certification Shashwat holds is listed on the certifications page, with its issuer."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Where does Shashwat Yadav write about marketing in Raipur?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "On the blog, with guides on digital marketing agencies in Raipur, digital marketing ads agencies in Raipur and how to select a performance marketing expert in Raipur."
       }
      }
     ]

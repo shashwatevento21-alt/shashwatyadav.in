@@ -36,12 +36,31 @@ const OVERRIDES = JSON.parse(read('redesign/seo-overrides.json'));
 const DATES = JSON.parse(read('redesign/case-study-dates.json')).dates;
 const EXPERIENCE = JSON.parse(read('redesign/experience-text.json'));
 const applyExperience = (str, p) => (EXPERIENCE[p] || []).reduce((t, [from, to]) => t.split(from).join(to), str);
+const ABOUT_EDITS = JSON.parse(read('redesign/about-edits.json'));
+const ABOUT_NEW = read('redesign/about-new-sections.html');
+const NEW_START = '<!-- ABOUT-NEW-START -->', NEW_END = '<!-- ABOUT-NEW-END -->';
+const escAttr = (s) => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;');
 // the approved titles and descriptions are written into the page here, so a rebuild of the pages never loses them
 function applyOverrides(html, p) {
   html = applyExperience(html, p);
+  // About page: the approved word-level edits, then the new sections (replaced in place on a re-run) just before the contact block
+  if (p === '/about') {
+    html = (ABOUT_EDITS[p] || []).reduce((t, [from, to]) => t.split(from).join(to), html);
+    html = html.replace(new RegExp(NEW_START + '[\\s\\S]*?' + NEW_END + '\\n*'), '');
+    const at = html.indexOf('  <!-- CONTACT -->');
+    if (at < 0) throw new Error('About: contact marker not found');
+    html = html.slice(0, at) + NEW_START + '\n' + ABOUT_NEW.replace(/\s+$/, '') + '\n  ' + NEW_END + '\n\n' + html.slice(at);
+  }
   const o = OVERRIDES[p]; if (!o) return html;
-  if (o.title) html = html.replace(/<title>[\s\S]*?<\/title>/, () => `<title>${o.title}</title>`);
-  if (o.description) html = html.replace(/(<meta name="description" content=")[^"]*(")/, (m, a, b) => a + o.description + b);
+  const setMeta = (re, value) => { html = html.replace(re, (m, a, b) => a + escAttr(value).replace(/&amp;amp;/g, '&amp;') + b); };
+  if (o.title) {
+    html = html.replace(/<title>[\s\S]*?<\/title>/, () => `<title>${o.title.replace(/&(?![a-z]+;|#[0-9]+;)/g, '&amp;')}</title>`);
+    setMeta(/(<meta property="og:title" content=")[^"]*(")/, o.title); setMeta(/(<meta name="twitter:title" content=")[^"]*(")/, o.title);
+  }
+  if (o.description) {
+    html = html.replace(/(<meta name="description" content=")[^"]*(")/, (m, a, b) => a + o.description.replace(/&(?![a-z]+;|#[0-9]+;)/g, '&amp;') + b);
+    setMeta(/(<meta property="og:description" content=")[^"]*(")/, o.description); setMeta(/(<meta name="twitter:description" content=")[^"]*(")/, o.description);
+  }
   return html;
 }
 
@@ -102,7 +121,22 @@ function build(pi) {
     webpage.about = { '@id': ID.person }; webpage.mainEntity = { '@id': ID.person };
     // the FAQ already on the page (its JSON-LD is kept as written; every question is visible on the page)
     const old = [...read('redesign/originals/about.html').matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map((m) => JSON.parse(m[1])).find((x) => x['@type'] === 'FAQPage');
-    if (old) g.push({ '@type': 'FAQPage', '@id': url + '#faq', isPartOf: { '@id': url + '#webpage' }, inLanguage: LANG, mainEntity: JSON.parse(applyExperience(JSON.stringify(old.mainEntity), p)) });
+    const applyAll = (str) => (ABOUT_EDITS[p] || []).reduce((t, [from, to]) => t.split(from).join(to), applyExperience(str, p));
+    const faq = old ? JSON.parse(applyAll(JSON.stringify(old.mainEntity))) : [];
+    // the new "More Questions" are read from the visible section, so the schema can only ever say what the page says
+    const plain = (s) => s.replace(/<svg[\s\S]*?<\/svg>/g, '').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+    for (const m of ABOUT_NEW.matchAll(/<button[^>]*class="abt-q"[^>]*>([\s\S]*?)<\/button><\/h3>\s*<div[^>]*>\s*<p class="abt-a">([\s\S]*?)<\/p>/g)) faq.push({ '@type': 'Question', name: decode(plain(m[1])), acceptedAnswer: { '@type': 'Answer', text: decode(plain(m[2])) } });
+    g.push({ '@type': 'FAQPage', '@id': url + '#faq', isPartOf: { '@id': url + '#webpage' }, inLanguage: LANG, mainEntity: faq });
+    // About page only: a profile page whose main entity is the Person, with the credentials that are listed on the page
+    webpage['@type'] = ['ProfilePage', 'AboutPage'];
+    const scholar = { '@type': 'Organization', name: 'Digital Scholar', url: 'https://www.digitalscholar.in/' };
+    const creds = ['Digital Marketing Program (First Class with Distinction)', 'Google Ads Performance Specialist', 'Meta Ads Performance Specialist', 'Social Media Content Expert', 'AI Creative Production Expert', 'AI Agent Specialist', 'AI Search and LLM Optimisation Expert'];
+    Object.assign(g[0], {
+      alternateName: ['Shashwat'],
+      alumniOf: [g[0].alumniOf, { '@type': 'EducationalOrganization', name: 'Digital Scholar', url: 'https://www.digitalscholar.in/' }],
+      hasCredential: creds.map((name) => ({ '@type': 'EducationalOccupationalCredential', name, credentialCategory: 'certificate', recognizedBy: scholar })),
+      knowsAbout: [...new Set([...g[0].knowsAbout, 'SEO', 'Generative Engine Optimisation', 'AI automation'])],
+    });
   }
   if (p === '/skills') webpage.about = { '@id': ID.person };
   if (p === '/contact') {
@@ -145,16 +179,18 @@ function schoolNode() { return { '@type': 'Organization', '@id': ID.school, name
 const dedupe = (graph) => { const seen = new Set(); return graph['@graph'].filter((n) => !n['@id'] || (!seen.has(n['@id']) && seen.add(n['@id']))); };
 
 // the same Person node, for the blog: the blog plugin reads this file and puts it into Rank Math's #person node
-fs.writeFileSync(path.join(repo, 'wordpress', 'shashwat-blog-layout', 'person.json'), JSON.stringify(personNode(), null, 1));
+if (process.argv.length <= 2) fs.writeFileSync(path.join(repo, 'wordpress', 'shashwat-blog-layout', 'person.json'), JSON.stringify(personNode(), null, 1));
 
+const ONLY = process.argv.slice(2).map((x) => '/' + x.replace(/^.*[/\\]Git[/\\]/, '').replace(/^\//, '')); // "about" or "/about" (Git Bash rewrites a leading slash)
 const out = {};
 for (const p of paths) {
   const pi = pageInfo(p);
   const graph = build(pi); graph['@graph'] = dedupe(graph);
   let html = pi.html;
-  html = html.replace(/<script type="application\/ld\+json"[^>]*>[\s\S]*?<\/script>\s*/g, ''); // the old blocks (About) are folded into the graph
+  html = html.replace(/[ \t]*<script type="application\/ld\+json"[^>]*>[\s\S]*?<\/script>\s*/g, ''); // the old blocks (About) are folded into the graph
   html = html.replace('</head>', `  <script type="application/ld+json" id="site-schema">${JSON.stringify(graph)}</script>\n</head>`);
-  fs.writeFileSync(path.join(repo, fileFor(p)), html);
+  // with page paths as arguments (node build-schema.mjs /about) only those page files are written; the rest stay byte-for-byte as they are
+  if (!ONLY.length || ONLY.includes(p)) fs.writeFileSync(path.join(repo, fileFor(p)), html);
   out[p] = graph;
 }
 fs.writeFileSync(path.join(repo, 'redesign', 'schema-graphs.json'), JSON.stringify(out, null, 1));

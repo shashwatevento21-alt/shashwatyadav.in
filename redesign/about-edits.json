@@ -1,0 +1,16 @@
+{
+  "note": "Approved word-level edits to the About page (Phase 1 plan). build-schema.mjs applies the pairs [old, new] to the page and to its FAQ schema; compare.mjs expects them. New sections live in redesign/about-new-sections.html.",
+  "/about": [
+    ["work with him to turn", "work with Shashwat to turn"],
+    ["Leading people is part of the job as well", "For Shashwat, leading people is part of the job as well"],
+    ["are familiar ground.", "are familiar ground for Shashwat."],
+    ["Seven certifications from Digital Scholar cover", "Seven certifications Shashwat holds from Digital Scholar cover"],
+    ["Yes. He teaches through", "Yes. Shashwat teaches through"],
+    ["Yes, it is part of his SEO work.", "Yes, GEO is part of Shashwat’s SEO work."],
+    ["Yes. He uses Claude Code", "Yes. Shashwat uses Claude Code"],
+    ["Industries I Work In", "Industries Shashwat Works In"],
+    [">How I Work<", ">How Shashwat Yadav Works<"],
+    ["Skills I carry", "Skills Shashwat Carries"],
+    ["class=\"abt-link\" href=\"/portfolio\">Read the full case studies", "class=\"abt-link\" href=\"/portfolio/\">Read the full case studies"]
+  ]
+}
