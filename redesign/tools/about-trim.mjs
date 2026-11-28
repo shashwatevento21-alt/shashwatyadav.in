@@ -13,5 +13,5 @@ const section = html.slice(a, b);
 const BLOCK = 'section|div|header|ul|ol|li|article|h2|h3|h4|p';
 const between = new RegExp('(</?(?:' + BLOCK + ')(?:\\s[^>]*)?>)\\s+(?=</?(?:' + BLOCK + ')(?:\\s[^>]*)?>)', 'g');
 const trimmed = section.replace(between, '$1');
-fs.writeFileSync(file, html.slice(0, a) + trimmed + html.slice(b));
+if (!process.env.DRY) fs.writeFileSync(file, html.slice(0, a) + trimmed + html.slice(b));
 console.log(`career map markup: ${section.length} -> ${trimmed.length} bytes (${section.length - trimmed.length} saved, ${((section.length - trimmed.length) / section.length * 100).toFixed(1)}%)`);
