@@ -1,6 +1,6 @@
 {
  "base": "http://test.local:8090",
- "when": "2026-11-27T18:23:35.524Z",
+ "when": "2026-11-28T04:56:49.265Z",
  "pageCount": 1,
  "pages": {
   "/about": {
@@ -1983,15 +1983,11 @@
     "form-error",
     "whatsapp-widget"
    ],
-   "htmlBytes": 94762,
+   "htmlBytes": 94733,
    "network": [
     {
      "method": "GET",
      "url": "https://www.googletagmanager.com/gtm.js"
-    },
-    {
-     "method": "GET",
-     "url": "https://www.googletagmanager.com/td"
     }
    ],
    "externalHosts": [
