@@ -54,7 +54,7 @@ export async function launchChrome(port = 9333, extraArgs = []) {
       if (msg.method === 'Runtime.consoleAPICalled' && msg.params.type === 'error') consoleErrors.push((msg.params.args || []).map((a) => a.value || a.description || '').join(' '));
     });
     return {
-      requests, responses, consoleErrors,
+      requests, responses, consoleErrors, cdp: (method, params) => s(method, params),
       async goto(url, { settle = 1200 } = {}) {
         const loaded = new Promise((res) => { const l = (msg) => { if (msg.sessionId === sessionId && msg.method === 'Page.loadEventFired') { res(); } }; listeners.push(l); setTimeout(res, 30000); });
         await s('Page.navigate', { url });

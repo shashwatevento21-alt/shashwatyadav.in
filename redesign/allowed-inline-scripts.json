@@ -1,0 +1,4 @@
+{
+  "note": "Approved extra inline scripts per page (hash as printed by extract-page.js). /about: the small head script that turns off content-visibility while jumping to an in-page link.",
+  "/about": ["2ad15b01"]
+}

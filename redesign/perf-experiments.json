@@ -1,0 +1,38 @@
+[
+ {
+  "variant": "E0-control",
+  "blocking ms": 1502,
+  "long tasks": 3,
+  "layout ms": 1766,
+  "style ms": 303,
+  "script ms": 338,
+  "all tasks ms": 3958
+ },
+ {
+  "variant": "E3-both",
+  "blocking ms": 1024,
+  "long tasks": 3,
+  "layout ms": 1317,
+  "style ms": 330,
+  "script ms": 100,
+  "all tasks ms": 2852
+ },
+ {
+  "variant": "E5-no-reveal-layers",
+  "blocking ms": 1423,
+  "long tasks": 4,
+  "layout ms": 1694,
+  "style ms": 317,
+  "script ms": 166,
+  "all tasks ms": 3851
+ },
+ {
+  "variant": "E6-E3+no-reveal-layers",
+  "blocking ms": 1021,
+  "long tasks": 4,
+  "layout ms": 1516,
+  "style ms": 313,
+  "script ms": 116,
+  "all tasks ms": 3107
+ }
+]

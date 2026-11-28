@@ -184,11 +184,15 @@
         p = Math.max(0, Math.min(1, p));
         route.style.setProperty('--j-progress', p.toFixed(4));
       };
-      var onScroll = function () { if (!ticking) { ticking = true; window.requestAnimationFrame(update); } };
+      var near = false; // true while the map is close to the screen: measuring it while it is far off would force the browser to lay out the whole off-screen section
+      var onScroll = function () { if (near && !ticking) { ticking = true; window.requestAnimationFrame(update); } };
       window.addEventListener('scroll', onScroll, { passive: true });
       window.addEventListener('resize', onScroll);
       route.style.setProperty('--j-progress', '0');
-      update();
+      new IntersectionObserver(function (entries) {
+        near = entries[entries.length - 1].isIntersecting;
+        if (near) window.requestAnimationFrame(update);
+      }, { rootMargin: '50% 0px' }).observe(root);
     }
   }
 

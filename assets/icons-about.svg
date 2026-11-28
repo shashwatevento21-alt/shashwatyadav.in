@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+<symbol id="ab-1" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
+<symbol id="ab-2" viewBox="0 0 24 24"><path d="M12 15a6 6 0 100-12 6 6 0 000 12z"/><path d="M8.2 13.6L7 21l5-3 5 3-1.2-7.4"/></symbol>
+<symbol id="ab-3" viewBox="0 0 24 24"><path d="M3 5a2 2 0 012-2h3.3a1 1 0 011 .7l1.5 4.5a1 1 0 01-.5 1.2l-2.3 1.1a11 11 0 005.5 5.5l1.1-2.3a1 1 0 011.2-.5l4.5 1.5a1 1 0 01.7 1V19a2 2 0 01-2 2h-1C9.7 21 3 14.3 3 6V5z"/></symbol>
+<symbol id="ab-4" viewBox="0 0 24 24"><path d="M21 12a9 9 0 01-13.4 7.8L3 21l1.3-4.4A9 9 0 1121 12z"/></symbol>
+<symbol id="ab-5" viewBox="0 0 24 24"><path d="M3 7l9 6 9-6M5 5h14a2 2 0 012 2v10a2 2 0 01-2 2H5a2 2 0 01-2-2V7a2 2 0 012-2z"/></symbol>
+<symbol id="ab-6" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11a7 7 0 10-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+<symbol id="ab-7" viewBox="0 0 24 24"><path d="M4 4h4v16H4zM10 9h4v1.5C14.8 9.4 16 9 17 9c2.2 0 3 1.4 3 4v7h-4v-6c0-1-.4-1.7-1.4-1.7S14 14 14 15v5h-4z"/></symbol>
+<symbol id="ab-8" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4"/><circle cx="12" cy="12" r="3.5"/><circle cx="17" cy="7" r=".6"/></symbol>
+</svg>

@@ -13,3 +13,6 @@ chatbot/chat-config.php
 # Local dev-server config (Claude Code preview only) — not needed on Hostinger.
 .claude/
 redesign/preview-build/
+redesign/experiments/
+redesign/screens/about-v/
+redesign/screens/about-final/
