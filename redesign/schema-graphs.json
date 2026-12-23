@@ -11,10 +11,10 @@
     "name": "Shashwat Yadav",
     "url": "https://shashwatyadav.com/",
     "image": "https://shashwatyadav.com/assets/images/shashwat-yadav-performance-marketing-expert.webp",
-    "jobTitle": "Ad Performance Marketing Head",
+    "jobTitle": "Assistant Manager, Performance Marketing",
     "worksFor": {
      "@type": "Organization",
-     "name": "The Digital Agency"
+     "name": "Avinash Group"
     },
     "address": {
      "@type": "PostalAddress",
@@ -77,7 +77,7 @@
     "@id": "https://shashwatyadav.com/#webpage",
     "url": "https://shashwatyadav.com/",
     "name": "Shashwat Yadav | Performance Marketing & SEO Expert Raipur",
-    "description": "Performance Marketing Expert managing ₹5.7L+ monthly ad spend across Google & Meta, SEO Specialist, and full-stack marketer.",
+    "description": "Performance Marketing Expert who managed ₹5.7L+ monthly ad spend across Google & Meta at The Digital Agency, SEO Specialist, and full-stack marketer.",
     "isPartOf": {
      "@id": "https://shashwatyadav.com/#website"
     },
@@ -94,7 +94,7 @@
     "@id": "https://shashwatyadav.com/#professionalservice",
     "name": "Shashwat Yadav",
     "url": "https://shashwatyadav.com/",
-    "description": "Performance Marketing Expert managing ₹5.7L+ monthly ad spend across Google & Meta, SEO Specialist, and full-stack marketer.",
+    "description": "Performance Marketing Expert who managed ₹5.7L+ monthly ad spend across Google & Meta at The Digital Agency, SEO Specialist, and full-stack marketer.",
     "image": "https://shashwatyadav.com/assets/images/shashwat-yadav-performance-marketing-expert.webp",
     "telephone": "+91 70001 98366",
     "email": "shashwatyadav012345@gmail.com",
@@ -131,10 +131,10 @@
     "name": "Shashwat Yadav",
     "url": "https://shashwatyadav.com/",
     "image": "https://shashwatyadav.com/assets/images/shashwat-yadav-performance-marketing-expert.webp",
-    "jobTitle": "Ad Performance Marketing Head",
+    "jobTitle": "Assistant Manager, Performance Marketing",
     "worksFor": {
      "@type": "Organization",
-     "name": "The Digital Agency"
+     "name": "Avinash Group"
     },
     "address": {
      "@type": "PostalAddress",
@@ -331,7 +331,7 @@
       "name": "Who is Shashwat Yadav?",
       "acceptedAnswer": {
        "@type": "Answer",
-       "text": "A performance marketer and SEO specialist in Raipur who leads a 15-person team."
+       "text": "A performance marketer and SEO specialist in Raipur who works as Assistant Manager, Performance Marketing at Avinash Group in Raipur."
       }
      },
      {
@@ -355,7 +355,7 @@
       "name": "What does Shashwat Yadav’s experience include?",
       "acceptedAnswer": {
        "@type": "Answer",
-       "text": "6+ years in performance marketing, a business founded in 2021, and a team lead role since March 2026."
+       "text": "6+ years in performance marketing, a business founded in 2021, a team lead role at The Digital Agency from March to November 2026, and an in-house role at Avinash Group since December 2026."
       }
      },
      {
@@ -424,10 +424,10 @@
      },
      {
       "@type": "Question",
-      "name": "What is Shashwat Yadav’s role at The Digital Agency?",
+      "name": "What was Shashwat Yadav’s role at The Digital Agency?",
       "acceptedAnswer": {
        "@type": "Answer",
-       "text": "Ad Performance Marketing Head since March 2026, leading a 15-person team that serves 30+ clients."
+       "text": "Ad Performance Marketing Head from March to November 2026. He led a 15-person team that served 30+ clients."
       }
      },
      {
@@ -452,6 +452,22 @@
       "acceptedAnswer": {
        "@type": "Answer",
        "text": "Websites, landing pages, workflow automations and tools using Claude Code and n8n, including the Insinfluencer website and creator platform, built from scratch."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Where does Shashwat Yadav work?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Shashwat works at Avinash Group in Raipur, in the in-house marketing department. Earlier, from March to November 2026, he worked at The Digital Agency in Raipur."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "What is Shashwat Yadav’s current role?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Assistant Manager, Performance Marketing at Avinash Group, Raipur. He joined on 1 December 2026 and handles performance marketing for the group’s different projects."
       }
      },
      {
@@ -494,10 +510,10 @@
     "name": "Shashwat Yadav",
     "url": "https://shashwatyadav.com/",
     "image": "https://shashwatyadav.com/assets/images/shashwat-yadav-performance-marketing-expert.webp",
-    "jobTitle": "Ad Performance Marketing Head",
+    "jobTitle": "Assistant Manager, Performance Marketing",
     "worksFor": {
      "@type": "Organization",
-     "name": "The Digital Agency"
+     "name": "Avinash Group"
     },
     "address": {
      "@type": "PostalAddress",
@@ -601,10 +617,10 @@
     "name": "Shashwat Yadav",
     "url": "https://shashwatyadav.com/",
     "image": "https://shashwatyadav.com/assets/images/shashwat-yadav-performance-marketing-expert.webp",
-    "jobTitle": "Ad Performance Marketing Head",
+    "jobTitle": "Assistant Manager, Performance Marketing",
     "worksFor": {
      "@type": "Organization",
-     "name": "The Digital Agency"
+     "name": "Avinash Group"
     },
     "address": {
      "@type": "PostalAddress",
@@ -720,10 +736,10 @@
     "name": "Shashwat Yadav",
     "url": "https://shashwatyadav.com/",
     "image": "https://shashwatyadav.com/assets/images/shashwat-yadav-performance-marketing-expert.webp",
-    "jobTitle": "Ad Performance Marketing Head",
+    "jobTitle": "Assistant Manager, Performance Marketing",
     "worksFor": {
      "@type": "Organization",
-     "name": "The Digital Agency"
+     "name": "Avinash Group"
     },
     "address": {
      "@type": "PostalAddress",
@@ -871,10 +887,10 @@
     "name": "Shashwat Yadav",
     "url": "https://shashwatyadav.com/",
     "image": "https://shashwatyadav.com/assets/images/shashwat-yadav-performance-marketing-expert.webp",
-    "jobTitle": "Ad Performance Marketing Head",
+    "jobTitle": "Assistant Manager, Performance Marketing",
     "worksFor": {
      "@type": "Organization",
-     "name": "The Digital Agency"
+     "name": "Avinash Group"
     },
     "address": {
      "@type": "PostalAddress",
@@ -1010,10 +1026,10 @@
     "name": "Shashwat Yadav",
     "url": "https://shashwatyadav.com/",
     "image": "https://shashwatyadav.com/assets/images/shashwat-yadav-performance-marketing-expert.webp",
-    "jobTitle": "Ad Performance Marketing Head",
+    "jobTitle": "Assistant Manager, Performance Marketing",
     "worksFor": {
      "@type": "Organization",
-     "name": "The Digital Agency"
+     "name": "Avinash Group"
     },
     "address": {
      "@type": "PostalAddress",
@@ -1149,10 +1165,10 @@
     "name": "Shashwat Yadav",
     "url": "https://shashwatyadav.com/",
     "image": "https://shashwatyadav.com/assets/images/shashwat-yadav-performance-marketing-expert.webp",
-    "jobTitle": "Ad Performance Marketing Head",
+    "jobTitle": "Assistant Manager, Performance Marketing",
     "worksFor": {
      "@type": "Organization",
-     "name": "The Digital Agency"
+     "name": "Avinash Group"
     },
     "address": {
      "@type": "PostalAddress",
@@ -1288,10 +1304,10 @@
     "name": "Shashwat Yadav",
     "url": "https://shashwatyadav.com/",
     "image": "https://shashwatyadav.com/assets/images/shashwat-yadav-performance-marketing-expert.webp",
-    "jobTitle": "Ad Performance Marketing Head",
+    "jobTitle": "Assistant Manager, Performance Marketing",
     "worksFor": {
      "@type": "Organization",
-     "name": "The Digital Agency"
+     "name": "Avinash Group"
     },
     "address": {
      "@type": "PostalAddress",
@@ -1427,10 +1443,10 @@
     "name": "Shashwat Yadav",
     "url": "https://shashwatyadav.com/",
     "image": "https://shashwatyadav.com/assets/images/shashwat-yadav-performance-marketing-expert.webp",
-    "jobTitle": "Ad Performance Marketing Head",
+    "jobTitle": "Assistant Manager, Performance Marketing",
     "worksFor": {
      "@type": "Organization",
-     "name": "The Digital Agency"
+     "name": "Avinash Group"
     },
     "address": {
      "@type": "PostalAddress",
@@ -1572,10 +1588,10 @@
     "name": "Shashwat Yadav",
     "url": "https://shashwatyadav.com/",
     "image": "https://shashwatyadav.com/assets/images/shashwat-yadav-performance-marketing-expert.webp",
-    "jobTitle": "Ad Performance Marketing Head",
+    "jobTitle": "Assistant Manager, Performance Marketing",
     "worksFor": {
      "@type": "Organization",
-     "name": "The Digital Agency"
+     "name": "Avinash Group"
     },
     "address": {
      "@type": "PostalAddress",
@@ -1729,10 +1745,10 @@
     "name": "Shashwat Yadav",
     "url": "https://shashwatyadav.com/",
     "image": "https://shashwatyadav.com/assets/images/shashwat-yadav-performance-marketing-expert.webp",
-    "jobTitle": "Ad Performance Marketing Head",
+    "jobTitle": "Assistant Manager, Performance Marketing",
     "worksFor": {
      "@type": "Organization",
-     "name": "The Digital Agency"
+     "name": "Avinash Group"
     },
     "address": {
      "@type": "PostalAddress",
@@ -1869,10 +1885,10 @@
     "name": "Shashwat Yadav",
     "url": "https://shashwatyadav.com/",
     "image": "https://shashwatyadav.com/assets/images/shashwat-yadav-performance-marketing-expert.webp",
-    "jobTitle": "Ad Performance Marketing Head",
+    "jobTitle": "Assistant Manager, Performance Marketing",
     "worksFor": {
      "@type": "Organization",
-     "name": "The Digital Agency"
+     "name": "Avinash Group"
     },
     "address": {
      "@type": "PostalAddress",
@@ -2009,10 +2025,10 @@
     "name": "Shashwat Yadav",
     "url": "https://shashwatyadav.com/",
     "image": "https://shashwatyadav.com/assets/images/shashwat-yadav-performance-marketing-expert.webp",
-    "jobTitle": "Ad Performance Marketing Head",
+    "jobTitle": "Assistant Manager, Performance Marketing",
     "worksFor": {
      "@type": "Organization",
-     "name": "The Digital Agency"
+     "name": "Avinash Group"
     },
     "address": {
      "@type": "PostalAddress",
@@ -2150,10 +2166,10 @@
     "name": "Shashwat Yadav",
     "url": "https://shashwatyadav.com/",
     "image": "https://shashwatyadav.com/assets/images/shashwat-yadav-performance-marketing-expert.webp",
-    "jobTitle": "Ad Performance Marketing Head",
+    "jobTitle": "Assistant Manager, Performance Marketing",
     "worksFor": {
      "@type": "Organization",
-     "name": "The Digital Agency"
+     "name": "Avinash Group"
     },
     "address": {
      "@type": "PostalAddress",
@@ -2290,10 +2306,10 @@
     "name": "Shashwat Yadav",
     "url": "https://shashwatyadav.com/",
     "image": "https://shashwatyadav.com/assets/images/shashwat-yadav-performance-marketing-expert.webp",
-    "jobTitle": "Ad Performance Marketing Head",
+    "jobTitle": "Assistant Manager, Performance Marketing",
     "worksFor": {
      "@type": "Organization",
-     "name": "The Digital Agency"
+     "name": "Avinash Group"
     },
     "address": {
      "@type": "PostalAddress",
@@ -2430,10 +2446,10 @@
     "name": "Shashwat Yadav",
     "url": "https://shashwatyadav.com/",
     "image": "https://shashwatyadav.com/assets/images/shashwat-yadav-performance-marketing-expert.webp",
-    "jobTitle": "Ad Performance Marketing Head",
+    "jobTitle": "Assistant Manager, Performance Marketing",
     "worksFor": {
      "@type": "Organization",
-     "name": "The Digital Agency"
+     "name": "Avinash Group"
     },
     "address": {
      "@type": "PostalAddress",
@@ -2570,10 +2586,10 @@
     "name": "Shashwat Yadav",
     "url": "https://shashwatyadav.com/",
     "image": "https://shashwatyadav.com/assets/images/shashwat-yadav-performance-marketing-expert.webp",
-    "jobTitle": "Ad Performance Marketing Head",
+    "jobTitle": "Assistant Manager, Performance Marketing",
     "worksFor": {
      "@type": "Organization",
-     "name": "The Digital Agency"
+     "name": "Avinash Group"
     },
     "address": {
      "@type": "PostalAddress",
@@ -2710,10 +2726,10 @@
     "name": "Shashwat Yadav",
     "url": "https://shashwatyadav.com/",
     "image": "https://shashwatyadav.com/assets/images/shashwat-yadav-performance-marketing-expert.webp",
-    "jobTitle": "Ad Performance Marketing Head",
+    "jobTitle": "Assistant Manager, Performance Marketing",
     "worksFor": {
      "@type": "Organization",
-     "name": "The Digital Agency"
+     "name": "Avinash Group"
     },
     "address": {
      "@type": "PostalAddress",
@@ -2817,10 +2833,10 @@
     "name": "Shashwat Yadav",
     "url": "https://shashwatyadav.com/",
     "image": "https://shashwatyadav.com/assets/images/shashwat-yadav-performance-marketing-expert.webp",
-    "jobTitle": "Ad Performance Marketing Head",
+    "jobTitle": "Assistant Manager, Performance Marketing",
     "worksFor": {
      "@type": "Organization",
-     "name": "The Digital Agency"
+     "name": "Avinash Group"
     },
     "address": {
      "@type": "PostalAddress",
@@ -3019,10 +3035,10 @@
     "name": "Shashwat Yadav",
     "url": "https://shashwatyadav.com/",
     "image": "https://shashwatyadav.com/assets/images/shashwat-yadav-performance-marketing-expert.webp",
-    "jobTitle": "Ad Performance Marketing Head",
+    "jobTitle": "Assistant Manager, Performance Marketing",
     "worksFor": {
      "@type": "Organization",
-     "name": "The Digital Agency"
+     "name": "Avinash Group"
     },
     "address": {
      "@type": "PostalAddress",
@@ -3129,10 +3145,10 @@
     "name": "Shashwat Yadav",
     "url": "https://shashwatyadav.com/",
     "image": "https://shashwatyadav.com/assets/images/shashwat-yadav-performance-marketing-expert.webp",
-    "jobTitle": "Ad Performance Marketing Head",
+    "jobTitle": "Assistant Manager, Performance Marketing",
     "worksFor": {
      "@type": "Organization",
-     "name": "The Digital Agency"
+     "name": "Avinash Group"
     },
     "address": {
      "@type": "PostalAddress",

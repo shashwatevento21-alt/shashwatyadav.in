@@ -88,7 +88,7 @@ const crumbsFor = (pi) => {
 // ---------- shared nodes
 const personNode = () => ({
   '@type': ['Person', 'Organization'], '@id': ID.person, name: FACTS.name, url: ROOT + '/', image: FACTS.image,
-  jobTitle: 'Ad Performance Marketing Head', worksFor: { '@type': 'Organization', name: 'The Digital Agency' },
+  jobTitle: 'Assistant Manager, Performance Marketing', worksFor: { '@type': 'Organization', name: 'Avinash Group' },
   address: FACTS.address, telephone: FACTS.phone, email: FACTS.email, sameAs: FACTS.sameAs,
   alumniOf: { '@type': 'EducationalOrganization', name: 'Shankar Charya Technical Campus' },
   hasOccupation: { '@type': 'Occupation', name: 'Performance Marketer and SEO Specialist', occupationLocation: { '@type': 'City', name: 'Raipur' }, experienceRequirements: EXPERIENCE.yearsOfExperience + ' years of experience' },

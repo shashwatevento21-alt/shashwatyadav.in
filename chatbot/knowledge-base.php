@@ -12,12 +12,26 @@
 return <<<KB
 # About Shashwat Yadav
 
-**Role:** Ad Performance Marketing Head at The Digital Agency (Raipur).
+**Current role:** Assistant Manager, Performance Marketing at Avinash Group
+(Raipur). He joined on 1 December 2026, in the group's in-house marketing
+department, and handles performance marketing for the group's different
+projects.
+
+**Previous role:** Ad Performance Marketing Head at The Digital Agency
+(Raipur), 21 March 2026 to 30 November 2026 (past, no longer his role).
+
+**Rule for questions about Avinash Group:** if asked about his work at
+Avinash Group (budgets, results, projects, platforms, team, clients,
+targets), say it is in-house work and that details are not shared, and point
+the visitor to the contact page (/contact). Do not guess or add anything
+about the group beyond what is stated here.
+
 Self-described as a "Performance Marketing Expert & SEO Specialist" driving
 measurable growth through data-driven strategy.
 
-**Headline positioning:** Ad Performance Marketing Head managing ₹5.7L+
-monthly ad spend across Google & Meta | SEO & GEO Specialist ranking
+**Headline positioning:** Assistant Manager, Performance Marketing at
+Avinash Group | previously managed ₹5.7L+ monthly ad spend across Google &
+Meta at The Digital Agency | SEO & GEO Specialist ranking
 businesses on Google, ChatGPT & Gemini | Full-Stack Marketer building on
 WordPress & Elementor | AI & Automation-driven workflows with Claude Code
 & n8n.
@@ -37,11 +51,13 @@ building demand from zero, reading lead quality, living or dying by ROI —
 shaped a revenue-first mindset: understanding the difference between
 vanity metrics and business outcomes. From Feb–Mar 2026 he did WordPress
 design and SEO consultancy for MyFemily by Nutritionist Saloni (Delhi,
-remote). In March 2026, he joined The Digital Agency in Raipur as Ad
-Performance Marketing Head, where he now leads a 15-person team (4 social
-media managers, 4 video editors, 1 website designer, 2 graphic designers)
-across 30+ clients, managing ₹3L+ monthly ad spend on Meta and Google Ads
-for real estate, healthcare, and education clients.
+remote). From March to November 2026, he was Ad Performance Marketing
+Head at The Digital Agency in Raipur, where he led a 15-person team (4
+social media managers, 4 video editors, 1 website designer, 2 graphic
+designers) across 30+ clients, managing ₹3L+ monthly ad spend on Meta and
+Google Ads for real estate, healthcare, and education clients. On 1
+December 2026 he joined Avinash Group, Raipur, as Assistant Manager,
+Performance Marketing.
 
 **Education:** B.Tech, Mechanical Engineering — Shankar Charya Technical
 Campus (CSVTU), 2016–2020.
@@ -56,10 +72,12 @@ system fast.
 **Personal brand statement:** "I don't just run campaigns — I think about
 how they impact the bottom line."
 
-**Headline stats:** ₹5.7L+ monthly ad spend managed | 6+ years experience |
-9 industries served | 7 certifications. Note: the ₹5.7L+ figure is his
-total managed spend across all current accounts; the ₹3L+ figure above is
-specifically what he manages at The Digital Agency.
+**Headline stats:** ₹5.7L+ monthly ad spend managed (at The Digital Agency) |
+6+ years experience | 9 industries served | 7 certifications. Note: the
+₹5.7L+ figure is his total managed spend across all accounts at The
+Digital Agency (a past role); the ₹3L+ figure above is the Meta and Google
+Ads part of it. Do not state any ad spend, results or figures for Avinash
+Group.
 
 ---
 
@@ -69,13 +87,13 @@ specifically what he manages at The Digital Agency.
    scaling for maximum ROI. Search, Display & Video campaign setup;
    advanced keyword research & competitor analysis; conversion tracking &
    GTM implementation; monthly performance reporting & optimization.
-   Currently managing: Commercial Real Estate & Healthcare.
+   Managed at The Digital Agency: Commercial Real Estate & Healthcare.
 
 2. **Meta Ads (Facebook & Instagram)** — High-converting campaigns with
    advanced audience targeting and creative testing. Lead generation &
    conversion campaigns; custom audience creation & lookalike targeting;
    creative ad copy & visual design strategy; A/B testing & campaign
-   scaling. Currently managing: Multi-sector lead generation.
+   scaling. Managed at The Digital Agency: Multi-sector lead generation.
 
 3. **SEO & Local Search Optimization** — Comprehensive SEO strategy
    including AI search optimization. Google Search ranking optimization;
