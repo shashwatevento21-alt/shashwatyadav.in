@@ -39,6 +39,9 @@ const fixHref = (h) => (h || '').replace(/^https?:\/\/(localhost|127\.0\.0\.1):8
 function normalise(side, isBefore) {
   for (const [pagePath, e] of Object.entries(side.pages)) {
     for (const l of e.links) l.href = fixHref(l.href);
+    // a cache-busting ?v=hash on an image or share-image address is not a content difference (the picture itself is checked by hand when it is replaced)
+    for (const i of e.images) if (i.src) i.src = i.src.replace(/[?]v=[0-9a-f]+$/, '');
+    for (const m of e.head.meta) if (m.content && /^(og:image|twitter:image)$/.test(m.property || m.name || '')) m.content = m.content.replace(/[?]v=[0-9a-f]+$/, '');
     if (isBefore) {
       // the approved SEO title/description changes (redesign/seo-overrides.json) are expected in the "after" side
       const ov = SEO_OVERRIDES[pagePath];
